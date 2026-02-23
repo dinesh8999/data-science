@@ -50,3 +50,68 @@ If cancellations increase when delivery time is high or when a certain payment m
 
 ---
 
+
+
+
+
+## 📘 Reading & Interpreting the Project Repository
+
+### 1️⃣ Project Intent & High-Level Flow
+
+This repository aims to address a real-world problem by following a structured data science workflow. The intent of the project is to take raw data, explore it to understand patterns and issues, and derive insights that can support decision-making related to the problem being studied.
+
+The high-level workflow reflected in the repository follows this flow:
+
+**Problem Understanding → Data Collection → Data Cleaning & Exploration → Analysis → Insights / Outputs**
+
+The structure of the repository mirrors this lifecycle. Early-stage work focuses on understanding and exploring the data, while later-stage work focuses on producing cleaner analysis and outputs. This shows that the project was approached step-by-step rather than jumping directly to results.
+
+Overall, the repository reflects an iterative approach where understanding the problem and the data comes before drawing conclusions.
+
+---
+
+### 2️⃣ Repository Structure & File Roles
+
+The repository is organized to separate different stages of the data science process:
+
+* **data/**
+  This folder contains raw or processed datasets. Raw data represents original inputs, while processed data reflects cleaning or transformation steps. This separation helps avoid accidentally modifying original data.
+
+* **notebooks/**
+  This folder contains exploratory analysis and experiments. Notebooks are used to understand patterns, clean data, and test ideas. Some notebooks appear more exploratory, while others contain more structured and finalized analysis.
+
+* **src/ or scripts/**
+  This folder contains reusable code such as data loading, preprocessing functions, or utility scripts. This indicates a move from ad-hoc exploration to reusable and maintainable code.
+
+* **outputs/ or reports/ or figures/**
+  This folder contains final results such as plots, summaries, or reports that communicate insights.
+
+**Exploratory vs Finalized Work:**
+Exploratory work is mainly in notebooks where ideas are tested and refined. Finalized outputs are stored separately, which shows a clear distinction between experimentation and results.
+
+**Where to Be Cautious:**
+A new contributor should avoid modifying raw data files or core processing scripts without understanding their role. Changes should ideally be made in new notebooks or feature branches to avoid breaking existing workflows.
+
+---
+
+### 3️⃣ Assumptions, Gaps, and Open Questions
+
+**Assumptions Identified:**
+
+* The data appears to be assumed as representative of the real-world scenario.
+* Some preprocessing steps assume certain fields are clean or complete without explicit validation.
+* The analysis assumes that observed patterns are meaningful for decision-making.
+
+**Gaps or Unclear Areas:**
+
+* Some notebooks lack clear explanations of why certain steps were taken.
+* The README could provide more context about the dataset source and limitations.
+* There is limited documentation on how to reproduce results from scratch.
+
+**One Improvement Suggestion:**
+Adding a short “Project Flow” or “How to Navigate This Repo” section in the README would help new contributors quickly understand where to start, what is exploratory, and what is considered stable output.
+
+---
+
+
+
